@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #eef3fd;
+  color: #0f1b4d;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+input,
+select {
+  font-family: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main {
+  margin-left: 228px;
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #f3f6fe 0%, #edf2fc 100%);
+}
+
+.content {
+  position: relative;
+  padding: 0 22px 24px 30px;
+}
+
+.swoosh-blue {
+  position: absolute;
+  top: -150px;
+  right: 150px;
+  width: 420px;
+  height: 260px;
+  background: linear-gradient(120deg, rgba(60,110,240,.10), rgba(60,110,240,.65));
+  transform: rotate(-32deg);
+  border-radius: 0 0 0 200px;
+}
+
+.swoosh-orange {
+  position: absolute;
+  top: -140px;
+  right: 60px;
+  width: 300px;
+  height: 220px;
+  background: linear-gradient(120deg, rgba(251,191,36,.25), rgba(251,191,36,.9));
+  transform: rotate(-32deg);
+  border-radius: 0 0 0 200px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #edf1fa;
+  box-shadow: 0 4px 18px rgba(30, 64, 175, .07);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-head h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #101a40;
+}
+
+.card-head h3.small-title {
+  font-size: 16.5px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #2b6cf6;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1250px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .row2,
+  .row3 {
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+  }
+
+  .academic {
+    height: 300px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px !important;
+    line-height: 38px !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .main {
+    margin-left: 70px;
+  }
+
+  .content {
+    padding: 0 12px 20px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero-img {
+    display: none;
+  }
+
+  .search-box {
+    width: 100% !important;
+  }
+
+  .profile div,
+  .profile svg {
+    display: none;
+  }
+
+  .swoosh-blue,
+  .swoosh-orange {
+    display: none;
+  }
+}
