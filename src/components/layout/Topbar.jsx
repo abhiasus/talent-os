@@ -41,7 +41,7 @@ export default function Topbar() {
         <div className="profile" onClick={() => setMenuOpen(!menuOpen)}>
           <img src={img.admin} alt="Dinesh Kumar" />
           <div>
-            <strong>Dinesh Kumar</strong>
+            <strong>Kumari </strong>
             <small>Institute Admin</small>
           </div>
           <ChevronDown size={18} />
